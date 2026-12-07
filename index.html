@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Timothée Capelle · Étudiant ingénieur Systèmes &amp; Réseaux</title>
+  <meta name="description" content="Portfolio de Timothée Capelle, étudiant ingénieur en Systèmes et Réseaux à l'ENSEEIHT (Toulouse INP) : parcours, projets, mobilité internationale, CV et contact.">
+  <meta property="og:title" content="Timothée Capelle · Portfolio">
+  <meta property="og:description" content="Étudiant ingénieur Systèmes & Réseaux à l'ENSEEIHT, Toulouse.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f6f1e9">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <a class="brand" href="#accueil">Timothée Capelle</a>
+  <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav id="menu" aria-label="Navigation principale">
+    <a href="#parcours">Parcours</a>
+    <a href="#projets">Projets</a>
+    <a href="#international">International</a>
+    <a href="#engagement">Engagement</a>
+    <a href="#activites">Activités</a>
+    <a href="#carriere">Carrière</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ACCUEIL -->
+  <section class="hero" id="accueil">
+    <div class="hero-text">
+      <p class="eyebrow">Portfolio</p>
+      <h1>Bonjour, je suis <span class="accent">Timothée</span>.</h1>
+      <p class="lead">Étudiant ingénieur en 2<sup>e</sup> année <strong>Systèmes et Réseaux</strong> à l'ENSEEIHT (Toulouse INP). J'aime comprendre comment les systèmes communiquent, du processus Unix au signal radio, et construire des choses qui fonctionnent.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projets">Voir mes projets</a>
+        <a class="btn" href="#contact">Me contacter</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <!-- Ajoute ta photo dans assets/photo.jpg -->
+      <img src="assets/photo.jpg" alt="Portrait de Timothée Capelle" width="320" height="360"
+           onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-fallback',textContent:'TC',ariaLabel:'Initiales de Timothée Capelle'}))">
+    </div>
+  </section>
+
+  <!-- PARCOURS -->
+  <section id="parcours">
+    <div class="section-head">
+      <p class="eyebrow">01</p>
+      <h2>Parcours ingénieur</h2>
+    </div>
+    <div class="two-col">
+      <div>
+        <h3>Formation</h3>
+        <ul class="timeline">
+          <li>
+            <span class="when">2025 – aujourd'hui</span>
+            <strong>ENSEEIHT, Toulouse INP</strong>
+            <span>Cycle ingénieur, département Systèmes et Réseaux (SN). 1<sup>re</sup> année validée, 2<sup>e</sup> année en cours.</span>
+          </li>
+          <!-- Ajoute ici ta formation précédente (classe prépa, DUT, lycée…) -->
+        </ul>
+      </div>
+      <div>
+        <h3>Domaines étudiés</h3>
+        <div class="chips">
+          <span>Programmation système (C)</span>
+          <span>Réseaux &amp; protocoles</span>
+          <span>Programmation orientée objet (Java)</span>
+          <span>Télécommunications numériques</span>
+          <span>Traitement du signal</span>
+          <span>Architecture des ordinateurs</span>
+          <span>Réseaux locaux</span>
+          <span>Théorie des graphes</span>
+          <span>Systèmes d'exploitation</span>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="mt">Compétences techniques</h3>
+    <div class="skills">
+      <div class="skill-card">
+        <h4>Langages</h4>
+        <p>C · Java · MATLAB · Shell</p>
+      </div>
+      <div class="skill-card">
+        <h4>Réseaux &amp; systèmes</h4>
+        <p>Linux · RIP · DHCP · NAT · DNS (bind9) · Apache · iptables · VirtualBox</p>
+      </div>
+      <div class="skill-card">
+        <h4>Outils</h4>
+        <p>Git / GitLab · LaTeX (Overleaf) · VS Code · UML</p>
+      </div>
+      <div class="skill-card">
+        <h4>Langues</h4>
+        <p>Français (natif) · Anglais · Japonais (débutant)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projets">
+    <div class="section-head">
+      <p class="eyebrow">02</p>
+      <h2>Projets</h2>
+    </div>
+    <div class="projects">
+
+      <article class="project featured">
+        <div class="project-tags"><span>Java</span><span>Swing</span><span>Algorithmique</span></div>
+        <h3>Générateur de cartes procédurales</h3>
+        <p>Projet long de programmation orientée objet : génération d'un monde à partir de bruit de Perlin, découpage en biomes par Voronoï et remplissage par diffusion, rendu 3D avec l'algorithme du peintre en Swing, et couche de simulation d'animaux.</p>
+        <p class="mine"><strong>Ma contribution :</strong> HeightMap, BiomeMap, MapRenderer, courbes de niveau, rendu 3D et relecture de code. J'ai aussi rédigé le manuel utilisateur, le rapport individuel et les supports de présentation.</p>
+        <!-- <a class="link" href="https://github.com/…">Code source →</a> -->
+      </article>
+
+      <article class="project featured">
+        <div class="project-tags"><span>Réseaux</span><span>VirtualBox</span><span>Linux</span></div>
+        <h3>Infrastructure d'un FAI simplifié</h3>
+        <p>Simulation d'un fournisseur d'accès à Internet : plusieurs routeurs, des box clientes et des postes, le tout dans des machines virtuelles.</p>
+        <p class="mine"><strong>Réalisé :</strong> plan d'adressage complet (réseau public 30.3.8.0/24, privé 192.168.173.0/25), routage RIP, DHCP, SNAT/DNAT, DNS avec bind9, serveur Apache et règles iptables.</p>
+      </article>
+
+      <article class="project">
+        <div class="project-tags"><span>C</span><span>Unix</span></div>
+        <h3>Minishell</h3>
+        <p>Interpréteur de commandes en C : création de processus (fork/execvp), gestion des signaux SIGCHLD, SIGINT et SIGTSTP, masquage avec sigprocmask et affichage du prompt avec readline.</p>
+      </article>
+
+      <article class="project">
+        <div class="project-tags"><span>MATLAB</span><span>Télécoms</span></div>
+        <h3>Chaîne DVB-RCS2 MF-TDMA</h3>
+        <p>Génération de signal, filtrage en racine de cosinus surélevé avec compensation du retard, démodulation, et étude des modulations QPSK, 8-PSK et 16-QAM.</p>
+      </article>
+
+      <article class="project">
+        <div class="project-tags"><span>MATLAB</span><span>Télécoms</span></div>
+        <h3>Chaîne OFDM</h3>
+        <p>Transmission BPSK sur 16 porteuses à travers un canal multitrajets de Rayleigh, avec garde, préfixe cyclique et égaliseur ZFE.</p>
+      </article>
+
+      <article class="project">
+        <div class="project-tags"><span>Java</span><span>Design patterns</span></div>
+        <h3>Jeu des 13 allumettes</h3>
+        <p>Jeu en Java avec patron Stratégie pour les joueurs et Proxy pour empêcher la triche.</p>
+      </article>
+
+      <article class="project">
+        <div class="project-tags"><span>Java RMI</span><span>Systèmes répartis</span></div>
+        <h3>Intergiciel de type JMS</h3>
+        <p>Mini-MOM en Java RMI avec publication/abonnement sur un topic, interface de rappel <code>onMessage</code> et client de démonstration.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- INTERNATIONAL -->
+  <section id="international">
+    <div class="section-head">
+      <p class="eyebrow">03</p>
+      <h2>Mobilité internationale <span class="jp" lang="ja">にほん</span></h2>
+    </div>
+    <div class="two-col">
+      <div>
+        <p>Vivre, travailler et voyager à l'étranger fait partie de ce que je cherche dans ma formation d'ingénieur : s'adapter, communiquer autrement, sortir de ses repères.</p>
+        <h3>Le Japon</h3>
+        <p>Je m'intéresse au Japon et j'apprends le japonais : vocabulaire, conjugaison, bases de la langue. J'y ai préparé un long voyage (logistique, déplacements, vie quotidienne).</p>
+        <!-- Ajoute ici ton récit de voyage, tes photos, ta vidéo de présentation -->
+      </div>
+      <div class="callout">
+        <p class="callout-jp" lang="ja">はじめまして</p>
+        <p class="callout-fr">« Hajimemashite » : enchanté de faire votre connaissance.</p>
+        <!-- <a class="btn" href="#">Voir ma vidéo de présentation</a> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGAGEMENT -->
+  <section id="engagement">
+    <div class="section-head">
+      <p class="eyebrow">04</p>
+      <h2>Engagement citoyen</h2>
+    </div>
+    <div class="todo">
+      <p><strong>À compléter.</strong> Décris ici tes engagements : association, bénévolat, vie étudiante, délégué de promo… Pour chacun : ton rôle, les dates, ce que tu y as fait et appris.</p>
+    </div>
+  </section>
+
+  <!-- ACTIVITES -->
+  <section id="activites">
+    <div class="section-head">
+      <p class="eyebrow">05</p>
+      <h2>Sport &amp; autres activités</h2>
+    </div>
+    <div class="skills">
+      <div class="skill-card">
+        <h4>Randonnée</h4>
+        <p>Surtout dans les Pyrénées, à portée de Toulouse.</p>
+      </div>
+      <div class="skill-card">
+        <h4>Jeux vidéo</h4>
+        <p>Pokémon, et un goût pour l'émulation sur Linux et Android.</p>
+      </div>
+      <div class="skill-card">
+        <h4>Linux</h4>
+        <p>Je bricole mon environnement : configuration, dépannage, outils en ligne de commande.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARRIERE -->
+  <section id="carriere">
+    <div class="section-head">
+      <p class="eyebrow">06</p>
+      <h2>Développement de carrière</h2>
+    </div>
+    <div class="two-col">
+      <div>
+        <h3>CV</h3>
+        <p>Mon parcours, mes compétences et mes expériences en un document.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="assets/CV-francais.pdf" download>CV en français (PDF)</a>
+          <a class="btn" href="assets/CV-english.pdf" download>CV in English (PDF)</a>
+        </div>
+      </div>
+      <div>
+        <h3>Elevator pitch</h3>
+        <p>Une présentation courte de qui je suis et de ce que je recherche (octobre 2025).</p>
+        <!-- Remplace par ta vidéo : <video controls src="assets/pitch.mp4"></video> -->
+      </div>
+    </div>
+    <p class="note">Je m'intéresse à la filière réseaux proposée à partir de la 2<sup>e</sup> année, et je cherche des stages en réseaux, systèmes et télécommunications.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-head">
+      <p class="eyebrow">07</p>
+      <h2>Contact</h2>
+    </div>
+    <ul class="contact-list">
+      <li><span>Mail universitaire</span><a href="mailto:timothee.capelle@etu.toulouse-inp.fr">timothee.capelle@etu.toulouse-inp.fr</a></li>
+      <li><span>Mail personnel</span><a href="mailto:capelletimothee1@gmail.com">capelletimothee1@gmail.com</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/timoth%C3%A9e-capelle-451250327" target="_blank" rel="noopener">Timothée Capelle</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year">2026</span> Timothée Capelle</p>
+  <a href="#top">Retour en haut ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
